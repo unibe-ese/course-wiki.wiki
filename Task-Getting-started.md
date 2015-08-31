@@ -6,11 +6,8 @@ To register for a project, you must
 * Create an account on **trello.com** (if you already have one, you can reuse it) 
 * Fill out the [ESE registration form](https://docs.google.com/forms/d/1bDCa9FH0USYnAshc2trGnSM-PtYU0bl5GfNyHgC66WM/viewform) 
 
-The registration will close on **Monday 22. @ 23.59**. <br>
-The groups will be communicated the following day (tuesday).
-
-Don't forget to follow us on [Twitter](https://twitter.com/ese_unibe_ch). 
-This communication channel will be used to send announcements. 
+The registration will close on **Monday 21. @ 23.59**. <br>
+The groups will be communicated the following day (Tuesday).
 
 ## 2. Code: Environment setup 
 
@@ -21,7 +18,7 @@ This communication channel will be used to send announcements.
 * install <a href="https://www.eclipse.org/downloads/">eclipse</a>
 * import existing maven project to eclipse
 * build the application using the **maven plugin**
-* save the project on github in a repo named `ese2014_warmup`. Use the same account that you mentioned when filling out the registration web form. 	
+* save the project on github in a repo named `ese2015_hello`. Use the same account that you mentioned when filling out the registration web form. 	
 
 Recommended readings for maven: 
 * <a href="http://maven.apache.org/archetype/maven-archetype-plugin/usage.html">How to install an archetype</a>
