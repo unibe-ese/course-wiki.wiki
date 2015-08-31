@@ -62,7 +62,7 @@ As last step, write a detailed description of each use case using our example as
 An optional UML sequence diagram can be added for clarification if the use case is complicated. 
 
 The Final use case document must be saved in your repository at the following location:  
-/Documentation/SRS/srs-v1.pdf
+**/Documentation/SRS/srs-v1.pdf**
 
 
 ### Resources
