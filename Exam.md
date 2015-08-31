@@ -1,5 +1,4 @@
-When does it takes place:
-**TBA**
+When does it takes place:  See [SCG website](http://scg.unibe.ch/teaching/ese)
 
 What it covers:
 
