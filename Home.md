@@ -23,7 +23,7 @@
 	<tr>
 		<td>Sep 23</td>
 		<td>Tutorial</td>
-		<td><a href="wiki/Task-FirstApp">First application</a></td>
+		<td><a href="wiki/Task-FirstApp">First application</a> (EDIT!)</td>
 	</tr>
 
 	<tr>
@@ -93,3 +93,4 @@
 		<td>-</td>
 	</tr>
 </table>
+** This schedule may be subject to change.
