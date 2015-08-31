@@ -1,6 +1,7 @@
 ## General information
 
-* The ESE course: [What is it about?](https://github.com/unibe-ese/course-wiki/wiki/About-ESE); [course page](http://scg.unibe.ch/teaching/ese)
+* The ESE course: 
+** [What is it about?](https://github.com/unibe-ese/course-wiki/wiki/About-ESE); [course page](http://scg.unibe.ch/teaching/ese)
 * Contact information: ese-staff@iam.unibe.ch (send only from @students.unibe.ch account!)
 * [Skeleton, slides, additional resources](https://github.com/unibe-ese/course-wiki)
 
