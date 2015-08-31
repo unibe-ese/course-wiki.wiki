@@ -92,5 +92,5 @@
 		<td>-</td>
 	</tr>
 </table>
-\* Assignment deadline is always on the day before the subsequent exercise hour.
+\* Assignment deadline is always on the day before the subsequent exercise hour. <br>
 NOTE: This schedule may be subject to change.
