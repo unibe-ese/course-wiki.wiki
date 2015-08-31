@@ -6,7 +6,6 @@
 
 
 ## Exercises
-\* Assignment deadline is always on the day before the subsequent exercise hour.
 
 <table>
   <tr>
@@ -93,4 +92,5 @@
 		<td>-</td>
 	</tr>
 </table>
-** This schedule may be subject to change.
+\* Assignment deadline is always on the day before the subsequent exercise hour.
+NOTE: This schedule may be subject to change.
