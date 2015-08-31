@@ -61,8 +61,8 @@ After writing the list, figure out the relationships drawing the UML diagram.
 As last step, write a detailed description of each use case using our example as a reference. 
 An optional UML sequence diagram can be added for clarification if the use case is complicated. 
 
-The Final use case document must be saved in your repository at the following location:  /Documentation/SRS <br>
-Accepted file types: doc/docx/odt/pdf
+The Final use case document must be saved in your repository at the following location:  
+/Documentation/SRS/srs-v1.pdf
 
 
 ### Resources
