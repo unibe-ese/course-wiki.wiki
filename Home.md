@@ -15,80 +15,80 @@
     <th>Weekly Assignment *</th>
   </tr>
   <tr>
-        <td>Sep 17</td>
+                <td>Sep 16</td>
 		<td>Introduction</td> 
-        <td><a href="wiki/Task-Getting-started">Getting started</a></td>
+                <td><a href="wiki/Task-Getting-started">Getting started</a></td>
 		
 	</tr>
 	<tr>
-		<td>Sep 24</td>
+		<td>Sep 23</td>
 		<td>Tutorial</td>
 		<td><a href="wiki/Task-FirstApp">First application</a></td>
 	</tr>
 
 	<tr>
-		<td>Oct 1</td>
+		<td>Sep 30</td>
 		<td>Requirements Elicitation</td>
 		<td><a href="wiki/Task-Requirements">Requirements Specification</a></td>
   </tr>
   <tr>
-		<td>Oct 8</td>
+		<td>Oct 7</td>
 		<td>Requirements review</td>
 		<td><a href="wiki/Task-UIPrototype">UI prototype</a></td>
 	</tr>
 	<tr>
-		<td>Oct 15</td>
+		<td>Oct 14</td>
 		<td>Prototype review & Planning</td>
 		<td><i>development</i></td>
 	</tr>
 	<tr>
-		<td>Oct 22</td>
+		<td>Oct 21</td>
 		<td>Meeting</td>
 		<td><i>development</i></td>
 	</tr>
 	<tr>
-		<td>Oct 29</td>
+		<td>Oct 28</td>
 		<td>Meeting</td>
 		<td><i>development</i></td>
 	
 	</tr>
 	<tr>
-		<td>Nov 5</td>
+		<td>Nov 4</td>
 		<td>Meeting / Testing tutorial</td>
 		<td><a href="wiki/Task-Release1">v1 Release</a></td>
 	</tr>
 	<tr>
-		<td>Nov 12</td>
+		<td>Nov 11</td>
 		<td>Meeting / Experiment</td>
 		<td><a href="wiki/Task-Cross-Reviewing">cross-reviewing</a></td>
 	</tr>
 	<tr>
-		<td>Nov 19</td>
+		<td>Nov 18</td>
 		<td>Meeting</td>
 		<td><i>development</i></td>
 	</tr>
 	<tr>
-		<td>Nov 26</td>
+		<td>Nov 25</td>
 		<td>Meeting</td>
 		<td><i>development</i></td>
 	</tr>
 	<tr>
-		<td>Dec 3</td>
+		<td>Dec 2</td>
 		<td>Usability testing</td>
 		<td><a href="wiki/Task-Showcase">Showcase presentation + v2 Release</a></td>
 	</tr>
 	<tr>
-		<td>Dec 10</td>
+		<td>Dec 9</td>
 		<td>Project showcase</td>
 		<td>-</td>
 	</tr>
 	<tr>
-		<td>Dec 17</td>
+		<td>Dec 16</td>
 		<td>Exam preparation</td>
 		<td>-</td>
 	</tr>
 	<tr>
-		<td>TBA</td>
+		<td>Jan 7</td>
 		<td><a href="wiki/Exam">Final Exam</a></td>
 		<td>-</td>
 	</tr>
