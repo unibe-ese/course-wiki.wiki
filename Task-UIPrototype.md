@@ -9,7 +9,7 @@ If for any reason you don't like this tool, feel free to use another one.
 Your end result should look (more or less) like the following example: 
 - [interactive prototype](https://www.fluidui.com/demo/desktop-settings/)
 
-The final prototype must be saved in your repository at the following location:  /Prototype/<br>
+The final prototype must be saved in your repository at the following location:  **/Prototype/**<br>
 If you will be using fluidui.com, put a link to your prototype in a file named "wireframe.txt". <br>
 Otherwise export your prototype in one of the following formats: png/jpg/pdf/html
 
