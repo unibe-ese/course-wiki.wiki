@@ -42,7 +42,7 @@ Our goal is to focus on very specific matching criteria and to connect students 
 Let's say, for example, that Alice failed the P1 exam last semester and needs some help to prepare for the next exam session. 
 She would ideally want to get in touch with somebody that already took the exam 1 or 2 years ago and passed it with a good grade. 
 Our web portal is the place where a person fulfilling these requirements can be found. 
-In fact, she eventually gets in touch with Bob who took the same exam the year before and got a good grade (5.5). Bob asks for 40.-/hour, but Alice can be sure that he will be able to help her.   
+In fact, she eventually gets in touch with Bob who took the same exam the year before and got a good grade (5.5). Bob asks for 40.-/hour, but Alice has good reasons to think that he will be able to help her.   
 
 
 
