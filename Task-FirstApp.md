@@ -34,7 +34,7 @@ Some examples are:
 *  http://owltutors.ch
 
 The problem is that these websites are quite generic. 
-They are designed to accommodate a wide range of profiles and tuition subjects. 
+They are designed to accommodate a wide range of profiles and study subjects. 
 
 What we want instead is a platform targeted to university students who are preparing for a specific exam. 
 Let's say, for example, that Tom failed the P1 exam last semester and needs some help to prepare for the next exam session. 
