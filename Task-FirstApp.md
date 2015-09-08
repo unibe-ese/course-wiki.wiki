@@ -42,6 +42,17 @@ He would ideally want to get in touch with somebody that already took the exam 1
 Our web portal is the place where a person fulfilling these requirements can be found. 
 Our goal is to focus on very specific matching criteria and to connect students who have sufficient knowledge to support each other.  
 
+
+### User stories
+* As a student I want to find a tutor that studied the subject I'm preparing for.
+* As a student I want to make sure that a tutor can provide his services according to my needs. 
+* As a student I want to make sure that a tutor has good knowledge of the subject.  
+* As a student I want to contact a tutor and discuss the details of the engagement.  
+* As a tutor I want to create a rich profile that highlights my skills and maximizes my visibility. 
+* As a tutor I want to protect my privacy. 
+* As a tutor I want to effortlessly interact with potential customers.
+* As a service provider I want to earn a commission on each engagement. 
+
 ## 3. Analyze: project description
 
 During the next exercise hour you and your team will have the chance to get a better understanding of what your customer expects from the product that you will develop. 
