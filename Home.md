@@ -22,7 +22,7 @@
 	<tr>
 		<td>Sep 23</td>
 		<td>Tutorial</td>
-		<td><a href="wiki/Task-FirstApp">First application</a> (EDIT!)</td>
+		<td><a href="wiki/Task-FirstApp">First application</a> </td>
 	</tr>
 
 	<tr>
