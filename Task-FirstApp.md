@@ -37,11 +37,13 @@ The problem is that these websites are quite generic.
 They are designed to accommodate a wide range of profiles and study subjects. 
 
 What we want instead is a platform targeted to university students who are preparing for a specific exam. 
-
-Let's say, for example, that Tom failed the P1 exam last semester and needs some help to prepare for the next exam session. 
-He would ideally want to get in touch with somebody that already took the exam 1 or 2 years ago and passed it with a good grade. 
-Our web portal is the place where a person fulfilling these requirements can be found. 
 Our goal is to focus on very specific matching criteria and to connect students who have sufficient knowledge to support each other.  
+
+Let's say, for example, that Alice failed the P1 exam last semester and needs some help to prepare for the next exam session. 
+She would ideally want to get in touch with somebody that already took the exam 1 or 2 years ago and passed it with a good grade. 
+Our web portal is the place where a person fulfilling these requirements can be found. 
+In fact, she eventually gets in touch with Bob who took the same exam the year before and got a good grade.   
+
 
 
 ### User stories
