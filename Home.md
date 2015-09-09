@@ -57,7 +57,7 @@
 	</tr>
 	<tr>
 		<td>Nov 11</td>
-		<td>Meeting / Experiment</td>
+		<td>Meeting </td>
 		<td><a href="wiki/Task-Cross-Reviewing">cross-reviewing</a></td>
 	</tr>
 	<tr>
