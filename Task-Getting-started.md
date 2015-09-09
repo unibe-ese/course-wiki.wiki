@@ -11,13 +11,11 @@ The groups will be communicated the following day (Tuesday).
 
 ## 2. Code: Environment setup 
 
+* install <a href="https://www.eclipse.org/downloads/">eclipse</a> (EE edition)
 * install <a href="http://maven.apache.org/download.cgi">maven</a>
 * create a project from the archetype 'co.ntier:spring-mvc-archetype' 
-* deploy the application to a server of your choice (e.g.  <a href="http://www.eclipse.org/jetty/documentation/9.0.0.M3/jetty-maven-plugin.html">jetty</a>, tomcat, glassfish).
+* deploy the application to a server  (e.g.  <a href="http://www.eclipse.org/jetty/documentation/9.0.0.M3/jetty-maven-plugin.html">jetty</a>).
 * test the deployed application in your browser (http://localhost:8080)
-* install <a href="https://www.eclipse.org/downloads/">eclipse</a>
-* import existing maven project to eclipse
-* build the application using the **maven plugin**
 * save the project on github in a repo named `ese2015_hello`. Use the same account that you mentioned when filling out the registration web form. 	
 
 Recommended readings for maven: 
