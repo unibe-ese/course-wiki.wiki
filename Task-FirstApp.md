@@ -12,7 +12,7 @@ You are asked to implement these new requirements:
 - view a user's profile. 
   - Create a page called "profile.jsp". By opening "profile.jsp?userId=123", you should be able to read the information related to the user corresponding to the given id. Information to be displayed are: id, first/last name, email, team name. 
 
-save the project on github in a repo named `ese2014_warmup2`. Use the same account that you mentioned when filling out the registration web form. 	
+save the project on github in a repo named `ese2015_warmup2`. Use the same account that you mentioned when filling out the registration web form. 	
 
 
 Recommended readings and reference material: 
