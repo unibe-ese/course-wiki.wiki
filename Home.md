@@ -52,7 +52,7 @@
 	</tr>
 	<tr>
 		<td>Nov 4</td>
-		<td>Meeting / Testing tutorial</td>
+		<td>Testing tutorial</td>
 		<td><a href="wiki/Task-Release1">v1 Release</a></td>
 	</tr>
 	<tr>
