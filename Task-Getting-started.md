@@ -14,7 +14,7 @@ The groups will be communicated the following day (Tuesday).
 * install <a href="https://www.eclipse.org/downloads/">eclipse</a> (EE edition)
 * install <a href="http://maven.apache.org/download.cgi">maven</a>
 * create a project from the archetype 'co.ntier:spring-mvc-archetype' 
-* deploy the application to a server  (e.g.  <a href="http://www.eclipse.org/jetty/documentation/9.0.0.M3/jetty-maven-plugin.html">jetty</a>) with a valid goal (e.g. in jetty --> "jetty:stop jetty:run").
+* deploy the application to a server with a valid goal (e.g. in  <a href="http://www.eclipse.org/jetty/documentation/9.0.0.M3/jetty-maven-plugin.html">jetty</a> --> "jetty:stop jetty:run").
 * test the deployed application in your browser (http://localhost:8080)
 * save the project on github in a repo named `ese2015_hello`. Use the same account that you mentioned when filling out the registration web form. 	
 
