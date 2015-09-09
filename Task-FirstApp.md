@@ -21,7 +21,7 @@ Recommended readings and reference material:
 - Spring data: [offical documentation](http://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
 - Spring framework: [youtube tutorials](https://www.youtube.com/watch?v=pU-4NybcjnE&list=PLBgMUB7xGcO1YY1J9NoXssmaB0FjLSbQ5), [tutorial](http://www.tutorialspoint.com/spring/index.htm)
 
-slides presented during the exercise hour can be found [here](https://github.com/ese-unibe-ch/ese2014-wiki/tree/master/slides). 
+slides presented during the exercise hour can be found in this git repository. 
 
 ## 2. Read: Project description
 
