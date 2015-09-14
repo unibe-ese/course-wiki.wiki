@@ -46,7 +46,7 @@
 	</tr>
 	<tr>
 		<td>Oct 28</td>
-		<td>Meeting</td>
+		<td>UML tutorial + Meeting</td>
 		<td><i>development</i></td>
 	
 	</tr>
