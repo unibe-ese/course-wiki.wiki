@@ -6,7 +6,7 @@ To register for a project, you must
 * Create an account on **trello.com** (if you already have one, you can reuse it) 
 * Fill out the [ESE registration form](https://docs.google.com/forms/d/1bDCa9FH0USYnAshc2trGnSM-PtYU0bl5GfNyHgC66WM/viewform) 
 
-The registration will close on **Monday 21. @ 23.59**. <br>
+The registration will close on **Sunday 20. @ 23.59**. <br>
 The groups will be communicated the following day (Tuesday).
 
 ## 2. Code: Environment setup 
