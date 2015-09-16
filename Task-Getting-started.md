@@ -7,7 +7,7 @@ To register for a project, you must
 * Fill out the [ESE registration form](https://docs.google.com/forms/d/1bDCa9FH0USYnAshc2trGnSM-PtYU0bl5GfNyHgC66WM/viewform) 
 
 The registration will close on **Sunday 20. @ 23.59**. <br>
-The groups will be communicated the following day (Tuesday).
+The groups will be communicated in the following days.
 
 ## 2. Code: Environment setup 
 
