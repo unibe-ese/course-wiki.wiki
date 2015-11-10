@@ -10,17 +10,18 @@ Accepted file types: txt, doc, pdf (diagrams can be embedded or saved as image f
 
 ### Project checkout
 For this assignment, you will look into the repository of another team. 
-The repository assigned to your team is assigned based on the formula: `((i+3)mod 9)`
+The repository assigned to your team is assigned based on the formula: `((i+3)mod 9)+1`
 
 That is: 
-1 -> 4, 
-2 -> 5, 
-3 -> 6, 
-4 -> 7, 
-5 -> 8, 
+1 -> 5, 
+2 -> 6, 
+3 -> 7, 
+4 -> 8, 
+5 -> 9, 
 6 -> 1, 
 7 -> 2, 
 8 -> 3.
+9 -> 4.
 
 The security settings on github should have been changed so that you have access to the assigned repo. During this week you will still be able to access your repository and work on your codebase. 
 Contact the assistants in case of troubles.
