@@ -20,8 +20,8 @@ That is:
 5 -> 9, 
 6 -> 1, 
 7 -> 2, 
-8 -> 3.
-9 -> 4.
+8 -> 3,
+9 -> 4
 
 The security settings on github should have been changed so that you have access to the assigned repo. During this week you will still be able to access your repository and work on your codebase. 
 Contact the assistants in case of troubles.
