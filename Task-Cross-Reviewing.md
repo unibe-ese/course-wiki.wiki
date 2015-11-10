@@ -5,8 +5,8 @@ The assignment consists of 2 points:
 
 2. Pick a class of choice from the controller package and analyze its code. Does the class have too many responsibilities ? Is there some logic that should be moved to another class ? If so, why ? 
 
-The Review must be saved in your repository at the following location: **/Review/ReviewForTeamX**  (where X is the team you reviewed)<br>
-Accepted file types: txt, doc, pdf (diagrams can be embedded or saved as image files)
+The Review must be saved in your repository as: **/Review/ReviewForTeamX.[txt|doc|pdf]**  
+(where X is the team you reviewed)
 
 ### Project checkout
 For this assignment, you will look into the repository of another team. 
